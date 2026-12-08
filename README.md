@@ -26,20 +26,3 @@ Open the notebook from the repository root. The default Run All executes synthet
 Download BIDMC version 1.0.0 from [PhysioNet](https://physionet.org/content/bidmc/1.0.0/) and place its CSV files in `data/BIDMC/bidmc_csv/`. The original patient partition is provided in `configs/PATIENT_SPLIT.csv`. The reserved internal test is not used in the training workflow.
 
 Set `RUN_TRAINING = True` to train V6 and PCDT, then `RUN_EVALUATION = True` to evaluate their checkpoints. PMST training (`RUN_PMST = True`) requires the rate-training caches. Keep these flags disabled for the default demonstration. A GPU is recommended for full training.
-
-## Repository contents
-
-| Path | Description |
-| --- | --- |
-| `models/` | Model architectures and objectives |
-| `configs/` | Original patient partition |
-| `core.py`, `train_rate.py`, `evaluate_rate.py`, `train_pmst.py` | Local workflow code used by the notebook |
-| `historical_scripts/` | Original research scripts |
-| `baselines/upstream.json` | External baseline repositories and recorded commits |
-| `results/` | Archived experimental summary tables |
-| `smoke_test.py` | Synthetic model verification |
-| `requirements.txt` | Dependencies for the main notebook |
-
-## Reproduction notes
-
-The default execution and synthetic model checks passed in the previous verification run; logs are included. Full training on BIDMC, complete external baseline execution, and exact reproduction of historical results have not been verified end to end. The portable training workflow regenerates targets instead of relying on historical caches. Historical baseline and matched experiment cells are source listings, not standalone executable stages. Historical scripts retain original paths. No raw patient signals or trained weights are bundled. External baseline code is not redistributed; consult the upstream repositories and their licenses.
