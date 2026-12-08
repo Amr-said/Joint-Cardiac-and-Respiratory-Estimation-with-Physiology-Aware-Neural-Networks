@@ -40,6 +40,3 @@ Set `RUN_TRAINING = True` to train V6 and PCDT, then `RUN_EVALUATION = True` to 
 | `smoke_test.py` | Synthetic model verification |
 | `requirements.txt` | Dependencies for the main notebook |
 
-## Reproduction notes
-
-The default execution and synthetic model checks passed in the previous verification run; logs are included. Full training on BIDMC, complete external baseline execution, and exact reproduction of historical results have not been verified end to end. The portable training workflow regenerates targets instead of relying on historical caches. Historical baseline and matched experiment cells are source listings, not standalone executable stages. Historical scripts retain original paths. No raw patient signals or trained weights are bundled. External baseline code is not redistributed; consult the upstream repositories and their licenses.
